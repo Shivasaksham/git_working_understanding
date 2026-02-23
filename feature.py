@@ -1,1 +1,14 @@
-print("This is the new featur")
+def ad(a,b):
+    return a+b
+
+def sb(a,b):
+    return a-b
+
+def ml(a,b):
+    return a*b
+
+def dv(a,b):
+    return a/b
+
+def md(a,b):
+    return a%b
